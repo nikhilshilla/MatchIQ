@@ -1,0 +1,86 @@
+﻿Removing existing origin...
+powershell : error: No such 
+remote: 'origin'
+At line:1 char:1
++ powershell 
+-ExecutionPolicy Bypass 
+-File push_script.ps1 > 
+push_log.t ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpe    cified: 
+(error:     No such remote: 
+    'origin':String)     
+[], RemoteExcep    tion
+    + FullyQualified    
+ErrorId : Native    
+CommandError
+ 
+Adding new origin...
+Adding files...
+warning: in the working 
+copy of 'App.tsx', LF will 
+be replaced by CRLF the 
+next time Git touches it
+warning: in the working 
+copy of 
+'package-lock.json', LF 
+will be replaced by CRLF 
+the next time Git touches it
+warning: in the working 
+copy of 'package.json', LF 
+will be replaced by CRLF 
+the next time Git touches it
+Committing...
+[master f1683e7] Project update
+ 44 files changed, 6267 insertions(+), 63 deletions(-)
+ create mode 100644 assets/images/avatar.png
+ create mode 100644 assets/images/banner.png
+ create mode 100644 assets/images/logo.png
+ create mode 100644 assets/images/pitch.png
+ create mode 100644 babel.config.js
+ create mode 100644 push_log.txt
+ create mode 100644 push_script.ps1
+ create mode 100644 src/components/team/RoleCounter.tsx
+ create mode 100644 src/components/team/TeamStatsBar.tsx
+ create mode 100644 src/components/tournament/TournamentCard.tsx
+ create mode 100644 src/components/ui/GradientButton.tsx
+ create mode 100644 src/context/AuthContext.tsx
+ create mode 100644 src/data/Database.ts
+ create mode 100644 src/data/MockDatabase.ts
+ create mode 100644 src/data/SeedData.ts
+ create mode 100644 src/logic/ContestEngine.ts
+ create mode 100644 src/logic/FantasyEngine.ts
+ create mode 100644 src/logic/MatchSimulator.ts
+ create mode 100644 src/logic/TeamValidator.ts
+ create mode 100644 src/logic/TournamentDiscovery.ts
+ create mode 100644 src/navigation/RootNavigator.tsx
+ create mode 100644 src/screens/LiveMatchScreen.tsx
+ create mode 100644 src/screens/LoginScreen.tsx
+ create mode 100644 src/screens/TeamBuilderScreen.tsx
+ create mode 100644 src/screens/TournamentDiscoveryScreen.tsx
+ create mode 100644 src/screens/auth/LoginScreen.tsx
+ create mode 100644 src/screens/auth/OtpScreen.tsx
+ create mode 100644 src/screens/auth/PhoneScreen.tsx
+ create mode 100644 src/screens/auth/ProfileSetupScreen.tsx
+ create mode 100644 src/screens/auth/SplashScreen.tsx
+ create mode 100644 src/screens/auth/WelcomeScreen.tsx
+ create mode 100644 src/screens/main/ContestLobbyScreen.tsx
+ create mode 100644 src/screens/main/HomeScreen.tsx
+ create mode 100644 src/screens/main/JoinContestScreen.tsx
+ create mode 100644 src/screens/main/LiveMatchScreen.tsx
+ create mode 100644 src/screens/main/ProfileScreen.tsx
+ create mode 100644 src/screens/main/TeamCreateScreen.tsx
+ create mode 100644 src/screens/main/TournamentDetailScreen.tsx
+ create mode 100644 src/screens/main/WalletScreen.tsx
+ create mode 100644 src/types/index.ts
+ create mode 100644 src/utils/constants.ts
+Renaming branch to main...
+Pushing...
+branch 'main' set up to track 'origin/main'.
+To https://github.com/nikhil
+shilla/MatchIQ
+ * [new branch]      main 
+-> main
